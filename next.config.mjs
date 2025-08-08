@@ -1,18 +1,7 @@
-/** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
+  output: 'export', // ضروري لـ GitHub Pages
+  basePath: '/orders-reminders-app', // اسم المستودع في GitHub
   trailingSlash: true,
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  images: {
-    unoptimized: true
-  },
-  assetPrefix: '/orders-reminders-app',
-  basePath: '/orders-reminders-app'
-}
-
-export default nextConfig
+  images: { unoptimized: true }, // إذا استخدمت صورًا
+};
+export default nextConfig;
